@@ -54,7 +54,6 @@ Además, la plantilla incluye páginas de apoyo:
 
 ## Capturas de pantalla
 
-> Coloca aquí las capturas de pantalla del portafolio funcionando en el navegador (por ejemplo, guárdalas en una carpeta `screenshots/` dentro del proyecto y enlázalas como se muestra abajo).
 
 ```markdown
 ![Página de inicio](assets/img/inicio.png)
