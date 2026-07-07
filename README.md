@@ -54,11 +54,15 @@ Además, la plantilla incluye páginas de apoyo:
 
 ## Capturas de pantalla
 
-
+**Página de inicio**
 ![Página de inicio](assets/img/inicio.png)
+**Sobre mí**
 ![Sección Sobre mí](assets/img/sobre-mi.png)
+**Curriculum**
 ![Sección Currículum](assets/img/curriculum.png)
+**Servicios**
 ![Sección Servicios](assets/img/servicios.png)
+**Contacto**
 ![Sección Contacto](assets/img/contacto.png)
 
 ---
